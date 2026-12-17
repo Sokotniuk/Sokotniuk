@@ -9,6 +9,7 @@
 <p>
   <img src="https://img.shields.io/badge/TUKE-FEI_·_Intelligent_Systems-58A6FF?style=flat-square" />
   <img src="https://img.shields.io/badge/Based_in-Košice,_Slovakia-1D2B53?style=flat-square" />
+  <a href="https://sokotniuk.github.io"><img src="https://img.shields.io/badge/Portfolio-sokotniuk.github.io-58A6FF?style=flat-square" /></a>
   <img src="https://komarev.com/ghpvc/?username=Sokotniuk&style=flat-square&color=58A6FF&label=profile+views" />
 </p>
 
@@ -74,6 +75,8 @@ that found the same error repeating on **6 stations in 2 waves**, with one plan 
 
 | Project | Stack | What it is |
 | --- | --- | --- |
+| [**⚡ Electricity bot**](https://github.com/Sokotniuk/Electricity_bot) | `Python` `Telegram` `LLM tool-calling` `SQLite` | Telegram bot for power outage schedules in **every region of Ukraine**. Write a city or address and an AI agent finds your queue in the operator's directory; the bot warns you before the power goes off and before it comes back. 22 tests. |
+| [**🌸 Portfolio site**](https://github.com/Sokotniuk/Sokotniuk.github.io) | `Three.js` `WebGL` `JavaScript` | [sokotniuk.github.io](https://sokotniuk.github.io): a 3D field of 22 000 flowers in a custom shader, chrome headings, full-screen animated project pages, EN/SK and three themes. |
 | [**Arduino Alarm Clock**](https://github.com/Sokotniuk/arduino-alarm-clock-uno) | `C++` `Arduino Uno` | Multifunctional alarm clock: display, real-time clock, buttons and joystick, colour-coded alarm modes, temperature & humidity monitoring. Coursework — **100/100**. |
 | [**Maze Game**](https://github.com/Sokotniuk/ncurses-maze-game) | `C` `ncurses` | Maze game with menus, level select, HUD (level, steps, timer, warnings), win/lose screens, file handling and custom rendering. |
 | [**Text Adventure Game**](https://github.com/Sokotniuk/Text-Adventure-Game) | `C` | Console adventure: explore, find the key and the sword, defeat the monster, rescue the princess. Game logic and state management. |
